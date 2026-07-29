@@ -1,0 +1,179 @@
+Province,Category,Department,Phone,Priority,Immediate Steps,Safety Advice
+Punjab,Medical Emergency,Rescue 1122,1122,High,Call emergency services and provide your location,Stay calm and follow instructions.
+Punjab,Road Accident & Traffic Emergency,Rescue 1122,1122,High,Report accident location and injuries,Do not move injured people unnecessarily.
+Punjab,Fire Emergency,Rescue 1122,1122,High,Leave the area and call rescue services,Avoid smoke and unsafe buildings.
+Punjab,Gas Leak & Explosion,Sui Gas Emergency,1199,High,Move away and report the leak,Do not use flames or electrical switches.
+Punjab,"Natural Disaster (Flood, Earthquake, Storm)",PDMA Punjab,1129,High,Move to a safe place,Follow official warnings.
+Punjab,Crime in Progress,Punjab Police,15,High,Report the crime immediately,Stay safe and avoid confrontation.
+Punjab,"Theft, Robbery & Property Crime",Punjab Police,15,High,File a police complaint,Keep evidence safe.
+Punjab,Missing Person,Punjab Police,15,High,Report the missing person,Provide photographs and details.
+Punjab,Kidnapping & Abduction,Punjab Police,15,High,Contact police immediately,Do not handle the situation alone.
+Punjab,Domestic Violence,Punjab Women Helpline,1043,High,Move to a safe place and seek help,Contact trusted support.
+Punjab,Women Harassment & Protection,Punjab Women Helpline,1043,High,Report harassment,Save evidence if safe.
+Punjab,Child Abuse & Child Protection,Child Protection Bureau,1121,High,Report suspected abuse,Keep the child safe.
+Punjab,Child Labour & Exploitation,Child Protection Bureau,1121,Medium,Report exploitation,Provide available information.
+Punjab,Cyber Crime & Online Fraud,FIA Cyber Crime,1991,Medium,Save screenshots and report,Do not share passwords.
+Punjab,Cyberbullying & Online Harassment,FIA Cyber Crime,1991,Medium,Collect evidence,Block harmful accounts.
+Punjab,Legal Aid & Human Rights,Ministry of Human Rights,1099,Medium,Explain your legal issue,Free legal guidance is available.
+Punjab,Police Complaint & Reporting,Punjab Police,15,Medium,Contact police,Keep complaint details.
+Punjab,Mental Health Support,Umang Mental Health Helpline,03117786264,Medium,Talk to a trusted person,Seek professional support.
+Punjab,Suicide Crisis Support,Umang Mental Health Helpline,03117786264,High,Reach out for immediate support,Do not face a crisis alone.
+Punjab,Animal Rescue,Rescue 1122,1122,Medium,Report animal emergency,Keep a safe distance.
+Punjab,Electricity Emergency,LESCO Complaint,118,High,Stay away from damaged wires,Do not touch electrical equipment.
+Punjab,Water & Utility Emergency,Local Utility Services,Contact Local Provider,Medium,Report the problem,Avoid unsafe areas.
+Punjab,Building Collapse & Rescue,Rescue 1122,1122,High,Call rescue services,Avoid unstable structures.
+Punjab,Poisoning Emergency,Rescue 1122,1122,High,Seek medical help immediately,Do not delay treatment.
+Punjab,Blood & Ambulance Support,Edhi Foundation,115,Medium,Request ambulance support,Provide patient details.
+Sindh,Medical Emergency,Rescue 1122,1122,High,Call emergency services and provide your location,Stay calm and follow instructions.
+Sindh,Road Accident & Traffic Emergency,Rescue 1122,1122,High,Report accident location and injuries,Do not move injured people unnecessarily.
+Sindh,Fire Emergency,Fire Brigade,16,High,Leave the area and call emergency services,Avoid smoke and unsafe buildings.
+Sindh,Gas Leak & Explosion,Sui Gas Emergency,1199,High,Move away and report the leak,Do not use flames or electrical switches.
+Sindh,"Natural Disaster (Flood, Earthquake, Storm)",PDMA Sindh,1129,High,Move to a safe location,Follow official warnings.
+Sindh,Crime in Progress,Sindh Police,15,High,Report the crime immediately,Stay safe and avoid confrontation.
+Sindh,"Theft, Robbery & Property Crime",Sindh Police,15,High,File a police complaint,Keep evidence safe.
+Sindh,Missing Person,Sindh Police,15,High,Report the missing person,Provide photographs and details.
+Sindh,Kidnapping & Abduction,Sindh Police,15,High,Contact police immediately,Do not handle the situation alone.
+Sindh,Domestic Violence,Sindh Women Protection Helpline,1094,High,Move to a safe place and seek help,Contact trusted support.
+Sindh,Women Harassment & Protection,Sindh Women Protection Helpline,1094,High,Report harassment,Save evidence if safe.
+Sindh,Child Abuse & Child Protection,Child Protection Authority Sindh,1121,High,Report suspected abuse,Keep the child safe.
+Sindh,Child Labour & Exploitation,Child Protection Authority Sindh,1121,Medium,Report exploitation,Provide available information.
+Sindh,Cyber Crime & Online Fraud,FIA Cyber Crime,1991,Medium,Save evidence and report,Do not share passwords.
+Sindh,Cyberbullying & Online Harassment,FIA Cyber Crime,1991,Medium,Collect evidence,Block harmful accounts.
+Sindh,Legal Aid & Human Rights,Ministry of Human Rights,1099,Medium,Explain your legal issue,Free legal guidance is available.
+Sindh,Police Complaint & Reporting,Sindh Police,15,Medium,Contact police,Keep complaint details.
+Sindh,Mental Health Support,Umang Mental Health Helpline,03117786264,Medium,Talk to a trusted person,Seek professional support.
+Sindh,Suicide Crisis Support,Umang Mental Health Helpline,03117786264,High,Reach out for immediate support,Do not face a crisis alone.
+Sindh,Animal Rescue,Rescue 1122,1122,Medium,Report animal emergency,Keep a safe distance.
+Sindh,Electricity Emergency,K-Electric Emergency,118,High,Stay away from damaged wires,Do not touch electrical equipment.
+Sindh,Water & Utility Emergency,Local Utility Services,Contact Local Provider,Medium,Report the problem,Avoid unsafe areas.
+Sindh,Building Collapse & Rescue,Rescue 1122,1122,High,Call rescue services,Avoid unstable structures.
+Sindh,Poisoning Emergency,Rescue 1122,1122,High,Seek medical help immediately,Do not delay treatment.
+Sindh,Blood & Ambulance Support,Edhi Foundation,115,Medium,Request ambulance support,Provide patient details.
+
+Khyber Pakhtunkhwa,Medical Emergency,Rescue 1122,1122,High,Call emergency services and provide your location,Stay calm and follow instructions.
+Khyber Pakhtunkhwa,Road Accident & Traffic Emergency,Rescue 1122,1122,High,Report accident location and injuries,Do not move injured people unnecessarily.
+Khyber Pakhtunkhwa,Fire Emergency,Rescue 1122,1122,High,Leave the area and call rescue services,Avoid smoke and unsafe buildings.
+Khyber Pakhtunkhwa,Gas Leak & Explosion,Sui Gas Emergency,1199,High,Move away and report the leak,Do not use flames or electrical switches.
+Khyber Pakhtunkhwa,"Natural Disaster (Flood, Earthquake, Storm)",PDMA KP,1700,High,Move to a safe location,Follow official warnings.
+Khyber Pakhtunkhwa,Crime in Progress,KP Police,15,High,Report the crime immediately,Stay safe and avoid confrontation.
+Khyber Pakhtunkhwa,"Theft, Robbery & Property Crime",KP Police,15,High,File a police complaint,Keep evidence safe.
+Khyber Pakhtunkhwa,Missing Person,KP Police,15,High,Report the missing person,Provide photographs and details.
+Khyber Pakhtunkhwa,Kidnapping & Abduction,KP Police,15,High,Contact police immediately,Do not handle the situation alone.
+Khyber Pakhtunkhwa,Domestic Violence,Ministry of Human Rights,1099,High,Move to a safe place and seek help,Contact trusted support.
+Khyber Pakhtunkhwa,Women Harassment & Protection,Ministry of Human Rights,1099,High,Report harassment,Save evidence if safe.
+Khyber Pakhtunkhwa,Child Abuse & Child Protection,Child Protection Unit,1121,High,Report suspected abuse,Keep the child safe.
+Khyber Pakhtunkhwa,Child Labour & Exploitation,Child Protection Unit,1121,Medium,Report exploitation,Provide available information.
+Khyber Pakhtunkhwa,Cyber Crime & Online Fraud,FIA Cyber Crime,1991,Medium,Save evidence and report,Do not share passwords.
+Khyber Pakhtunkhwa,Cyberbullying & Online Harassment,FIA Cyber Crime,1991,Medium,Collect evidence,Block harmful accounts.
+Khyber Pakhtunkhwa,Legal Aid & Human Rights,Ministry of Human Rights,1099,Medium,Explain your legal issue,Free legal guidance is available.
+Khyber Pakhtunkhwa,Police Complaint & Reporting,KP Police,15,Medium,Contact police,Keep complaint details.
+Khyber Pakhtunkhwa,Mental Health Support,Umang Mental Health Helpline,03117786264,Medium,Talk to a trusted person,Seek professional support.
+Khyber Pakhtunkhwa,Suicide Crisis Support,Umang Mental Health Helpline,03117786264,High,Reach out for immediate support,Do not face a crisis alone.
+Khyber Pakhtunkhwa,Animal Rescue,Rescue 1122,1122,Medium,Report animal emergency,Keep a safe distance.
+Khyber Pakhtunkhwa,Electricity Emergency,Local Electricity Provider,118,High,Stay away from damaged wires,Do not touch electrical equipment.
+Khyber Pakhtunkhwa,Water & Utility Emergency,Local Utility Services,Contact Local Provider,Medium,Report the problem,Avoid unsafe areas.
+Khyber Pakhtunkhwa,Building Collapse & Rescue,Rescue 1122,1122,High,Call rescue services,Avoid unstable structures.
+Khyber Pakhtunkhwa,Poisoning Emergency,Rescue 1122,1122,High,Seek medical help immediately,Do not delay treatment.
+Khyber Pakhtunkhwa,Blood & Ambulance Support,Edhi Foundation,115,Medium,Request ambulance support,Provide patient details.
+Balochistan,Medical Emergency,Rescue 1122,1122,High,Call emergency services and provide your location,Stay calm and follow instructions.
+Balochistan,Road Accident & Traffic Emergency,Rescue 1122,1122,High,Report accident location and injuries,Do not move injured people unnecessarily.
+Balochistan,Fire Emergency,Rescue 1122,1122,High,Leave the area and call rescue services,Avoid smoke and unsafe buildings.
+Balochistan,Gas Leak & Explosion,Sui Gas Emergency,1199,High,Move away and report the leak,Do not use flames or electrical switches.
+Balochistan,"Natural Disaster (Flood, Earthquake, Storm)",PDMA Balochistan,1129,High,Move to a safe location,Follow official warnings.
+Balochistan,Crime in Progress,Balochistan Police,15,High,Report the crime immediately,Stay safe and avoid confrontation.
+Balochistan,"Theft, Robbery & Property Crime",Balochistan Police,15,High,File a police complaint,Keep evidence safe.
+Balochistan,Missing Person,Balochistan Police,15,High,Report the missing person,Provide photographs and details.
+Balochistan,Kidnapping & Abduction,Balochistan Police,15,High,Contact police immediately,Do not handle the situation alone.
+Balochistan,Domestic Violence,Ministry of Human Rights,1099,High,Move to a safe place and seek help,Contact trusted support.
+Balochistan,Women Harassment & Protection,Ministry of Human Rights,1099,High,Report harassment,Save evidence if safe.
+Balochistan,Child Abuse & Child Protection,Child Protection Services,1121,High,Report suspected abuse,Keep the child safe.
+Balochistan,Child Labour & Exploitation,Child Protection Services,1121,Medium,Report exploitation,Provide available information.
+Balochistan,Cyber Crime & Online Fraud,FIA Cyber Crime,1991,Medium,Save evidence and report,Do not share passwords.
+Balochistan,Cyberbullying & Online Harassment,FIA Cyber Crime,1991,Medium,Collect evidence,Block harmful accounts.
+Balochistan,Legal Aid & Human Rights,Ministry of Human Rights,1099,Medium,Explain your legal issue,Free legal guidance is available.
+Balochistan,Police Complaint & Reporting,Balochistan Police,15,Medium,Contact police,Keep complaint details.
+Balochistan,Mental Health Support,Umang Mental Health Helpline,03117786264,Medium,Talk to a trusted person,Seek professional support.
+Balochistan,Suicide Crisis Support,Umang Mental Health Helpline,03117786264,High,Reach out for immediate support,Do not face a crisis alone.
+Balochistan,Animal Rescue,Rescue 1122,1122,Medium,Report animal emergency,Keep a safe distance.
+Balochistan,Electricity Emergency,Quetta Electric Supply Company,118,High,Stay away from damaged wires,Do not touch electrical equipment.
+Balochistan,Water & Utility Emergency,Local Utility Services,Contact Local Provider,Medium,Report the problem,Avoid unsafe areas.
+Balochistan,Building Collapse & Rescue,Rescue 1122,1122,High,Call rescue services,Avoid unstable structures.
+Balochistan,Poisoning Emergency,Rescue 1122,1122,High,Seek medical help immediately,Do not delay treatment.
+Balochistan,Blood & Ambulance Support,Edhi Foundation,115,Medium,Request ambulance support,Provide patient details.
+
+Islamabad Capital Territory,Medical Emergency,Rescue 1122,1122,High,Call emergency services and provide your location,Stay calm and follow instructions.
+Islamabad Capital Territory,Road Accident & Traffic Emergency,Rescue 1122,1122,High,Report accident location and injuries,Do not move injured people unnecessarily.
+Islamabad Capital Territory,Fire Emergency,Fire Brigade,16,High,Leave the area and call emergency services,Avoid smoke and unsafe buildings.
+Islamabad Capital Territory,Gas Leak & Explosion,Sui Gas Emergency,1199,High,Move away and report the leak,Do not use flames or electrical switches.
+Islamabad Capital Territory,"Natural Disaster (Flood, Earthquake, Storm)",NDMA,1129,High,Move to a safe location,Follow official warnings.
+Islamabad Capital Territory,Crime in Progress,Islamabad Police,15,High,Report the crime immediately,Stay safe and avoid confrontation.
+Islamabad Capital Territory,"Theft, Robbery & Property Crime",Islamabad Police,15,High,File a police complaint,Keep evidence safe.
+Islamabad Capital Territory,Missing Person,Islamabad Police,15,High,Report the missing person,Provide photographs and details.
+Islamabad Capital Territory,Kidnapping & Abduction,Islamabad Police,15,High,Contact police immediately,Do not handle the situation alone.
+Islamabad Capital Territory,Domestic Violence,Ministry of Human Rights,1099,High,Move to a safe place and seek help,Contact trusted support.
+Islamabad Capital Territory,Women Harassment & Protection,Ministry of Human Rights,1099,High,Report harassment,Save evidence if safe.
+Islamabad Capital Territory,Child Abuse & Child Protection,Child Protection Services,1121,High,Report suspected abuse,Keep the child safe.
+Islamabad Capital Territory,Child Labour & Exploitation,Child Protection Services,1121,Medium,Report exploitation,Provide available information.
+Islamabad Capital Territory,Cyber Crime & Online Fraud,FIA Cyber Crime,1991,Medium,Save evidence and report,Do not share passwords.
+Islamabad Capital Territory,Cyberbullying & Online Harassment,FIA Cyber Crime,1991,Medium,Collect evidence,Block harmful accounts.
+Islamabad Capital Territory,Legal Aid & Human Rights,Ministry of Human Rights,1099,Medium,Explain your legal issue,Free legal guidance is available.
+Islamabad Capital Territory,Police Complaint & Reporting,Islamabad Police,15,Medium,Contact police,Keep complaint details.
+Islamabad Capital Territory,Mental Health Support,Umang Mental Health Helpline,03117786264,Medium,Talk to a trusted person,Seek professional support.
+Islamabad Capital Territory,Suicide Crisis Support,Umang Mental Health Helpline,03117786264,High,Reach out for immediate support,Do not face a crisis alone.
+Islamabad Capital Territory,Animal Rescue,Rescue 1122,1122,Medium,Report animal emergency,Keep a safe distance.
+Islamabad Capital Territory,Electricity Emergency,IESCO Complaint,118,High,Stay away from damaged wires,Do not touch electrical equipment.
+Islamabad Capital Territory,Water & Utility Emergency,CDA Complaint,1334,Medium,Report the problem,Avoid unsafe areas.
+Islamabad Capital Territory,Building Collapse & Rescue,Rescue 1122,1122,High,Call rescue services,Avoid unstable structures.
+Islamabad Capital Territory,Poisoning Emergency,Rescue 1122,1122,High,Seek medical help immediately,Do not delay treatment.
+Islamabad Capital Territory,Blood & Ambulance Support,Edhi Foundation,115,Medium,Request ambulance support,Provide patient details.
+Gilgit-Baltistan,Medical Emergency,Rescue 1122,1122,High,Call emergency services and provide your location,Stay calm and follow instructions.
+Gilgit-Baltistan,Road Accident & Traffic Emergency,Rescue 1122,1122,High,Report accident location and injuries,Do not move injured people unnecessarily.
+Gilgit-Baltistan,Fire Emergency,Rescue 1122,1122,High,Leave the area and call rescue services,Avoid smoke and unsafe buildings.
+Gilgit-Baltistan,Gas Leak & Explosion,Sui Gas Emergency,1199,High,Move away and report the leak,Do not use flames or electrical switches.
+Gilgit-Baltistan,"Natural Disaster (Flood, Earthquake, Landslide, Storm)",Gilgit-Baltistan Disaster Management Authority,1129,High,Move to a safe location,Follow official warnings.
+Gilgit-Baltistan,Crime in Progress,GB Police,15,High,Report the crime immediately,Stay safe and avoid confrontation.
+Gilgit-Baltistan,"Theft, Robbery & Property Crime",GB Police,15,High,File a police complaint,Keep evidence safe.
+Gilgit-Baltistan,Missing Person,GB Police,15,High,Report the missing person,Provide photographs and details.
+Gilgit-Baltistan,Kidnapping & Abduction,GB Police,15,High,Contact police immediately,Do not handle the situation alone.
+Gilgit-Baltistan,Domestic Violence,Ministry of Human Rights,1099,High,Move to a safe place and seek help,Contact trusted support.
+Gilgit-Baltistan,Women Harassment & Protection,Ministry of Human Rights,1099,High,Report harassment,Save evidence if safe.
+Gilgit-Baltistan,Child Abuse & Child Protection,Child Protection Services,1121,High,Report suspected abuse,Keep the child safe.
+Gilgit-Baltistan,Child Labour & Exploitation,Child Protection Services,1121,Medium,Report exploitation,Provide available information.
+Gilgit-Baltistan,Cyber Crime & Online Fraud,FIA Cyber Crime,1991,Medium,Save evidence and report,Do not share passwords.
+Gilgit-Baltistan,Cyberbullying & Online Harassment,FIA Cyber Crime,1991,Medium,Collect evidence,Block harmful accounts.
+Gilgit-Baltistan,Legal Aid & Human Rights,Ministry of Human Rights,1099,Medium,Explain your legal issue,Free legal guidance is available.
+Gilgit-Baltistan,Police Complaint & Reporting,GB Police,15,Medium,Contact police,Keep complaint details.
+Gilgit-Baltistan,Mental Health Support,Umang Mental Health Helpline,03117786264,Medium,Talk to a trusted person,Seek professional support.
+Gilgit-Baltistan,Suicide Crisis Support,Umang Mental Health Helpline,03117786264,High,Reach out for immediate support,Do not face a crisis alone.
+Gilgit-Baltistan,Animal Rescue,Rescue 1122,1122,Medium,Report animal emergency,Keep a safe distance.
+Gilgit-Baltistan,Electricity Emergency,Local Electricity Provider,Contact Local Provider,High,Stay away from damaged wires,Do not touch electrical equipment.
+Gilgit-Baltistan,Water & Utility Emergency,Local Utility Services,Contact Local Provider,Medium,Report the problem,Avoid unsafe areas.
+Gilgit-Baltistan,Building Collapse & Rescue,Rescue 1122,1122,High,Call rescue services,Avoid unstable structures.
+Gilgit-Baltistan,Poisoning Emergency,Rescue 1122,1122,High,Seek medical help immediately,Do not delay treatment.
+Gilgit-Baltistan,Blood & Ambulance Support,Edhi Foundation,115,Medium,Request ambulance support,Provide patient details.
+
+Azad Jammu & Kashmir,Medical Emergency,Rescue 1122,1122,High,Call emergency services and provide your location,Stay calm and follow instructions.
+Azad Jammu & Kashmir,Road Accident & Traffic Emergency,Rescue 1122,1122,High,Report accident location and injuries,Do not move injured people unnecessarily.
+Azad Jammu & Kashmir,Fire Emergency,Rescue 1122,1122,High,Leave the area and call rescue services,Avoid smoke and unsafe buildings.
+Azad Jammu & Kashmir,Gas Leak & Explosion,Sui Gas Emergency,1199,High,Move away and report the leak,Do not use flames or electrical switches.
+Azad Jammu & Kashmir,"Natural Disaster (Flood, Earthquake, Landslide, Storm)",State Disaster Management Authority AJK,1122,High,Move to a safe location,Follow official warnings.
+Azad Jammu & Kashmir,Crime in Progress,AJK Police,15,High,Report the crime immediately,Stay safe and avoid confrontation.
+Azad Jammu & Kashmir,"Theft, Robbery & Property Crime",AJK Police,15,High,File a police complaint,Keep evidence safe.
+Azad Jammu & Kashmir,Missing Person,AJK Police,15,High,Report the missing person,Provide photographs and details.
+Azad Jammu & Kashmir,Kidnapping & Abduction,AJK Police,15,High,Contact police immediately,Do not handle the situation alone.
+Azad Jammu & Kashmir,Domestic Violence,Ministry of Human Rights,1099,High,Move to a safe place and seek help,Contact trusted support.
+Azad Jammu & Kashmir,Women Harassment & Protection,Ministry of Human Rights,1099,High,Report harassment,Save evidence if safe.
+Azad Jammu & Kashmir,Child Abuse & Child Protection,Child Protection Services,1121,High,Report suspected abuse,Keep the child safe.
+Azad Jammu & Kashmir,Child Labour & Exploitation,Child Protection Services,1121,Medium,Report exploitation,Provide available information.
+Azad Jammu & Kashmir,Cyber Crime & Online Fraud,FIA Cyber Crime,1991,Medium,Save evidence and report,Do not share passwords.
+Azad Jammu & Kashmir,Cyberbullying & Online Harassment,FIA Cyber Crime,1991,Medium,Collect evidence,Block harmful accounts.
+Azad Jammu & Kashmir,Legal Aid & Human Rights,Ministry of Human Rights,1099,Medium,Explain your legal issue,Free legal guidance is available.
+Azad Jammu & Kashmir,Police Complaint & Reporting,AJK Police,15,Medium,Contact police,Keep complaint details.
+Azad Jammu & Kashmir,Mental Health Support,Umang Mental Health Helpline,03117786264,Medium,Talk to a trusted person,Seek professional support.
+Azad Jammu & Kashmir,Suicide Crisis Support,Umang Mental Health Helpline,03117786264,High,Reach out for immediate support,Do not face a crisis alone.
+Azad Jammu & Kashmir,Animal Rescue,Rescue 1122,1122,Medium,Report animal emergency,Keep a safe distance.
+Azad Jammu & Kashmir,Electricity Emergency,Local Electricity Provider,Contact Local Provider,High,Stay away from damaged wires,Do not touch electrical equipment.
+Azad Jammu & Kashmir,Water & Utility Emergency,Local Utility Services,Contact Local Provider,Medium,Report the problem,Avoid unsafe areas.
+Azad Jammu & Kashmir,Building Collapse & Rescue,Rescue 1122,1122,High,Call rescue services,Avoid unstable structures.
+Azad Jammu & Kashmir,Poisoning Emergency,Rescue 1122,1122,High,Seek medical help immediately,Do not delay treatment.
+Azad Jammu & Kashmir,Blood & Ambulance Support,Edhi Foundation,115,Medium,Request ambulance support,Provide patient details.
